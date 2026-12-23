@@ -15,7 +15,15 @@
         <a href="index.html" class="logo-link">
             <img src="images/logo-utoho.jpg" alt="UTOHO - Construção civil e comércio" class="logo-img">
         </a>
-        <nav>
+
+        <!-- Botão Hamburger (Visível apenas em telas pequenas) -->
+        <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menu" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <nav id="nav-menu">
             <ul>
                 <li><a href="index.html" class="active">Quem somos</a></li>
                 <li><a href="projetos.html">Nossos Projetos</a></li>
@@ -23,6 +31,7 @@
             </ul>
         </nav>
     </header>
+
 
     <!-- Banner Principal -->
     <div class="hero-banner">
@@ -120,6 +129,20 @@
     <footer>
         <p>&copy; 2026 UTOHO - Construção civil e comércio. Todos os direitos reservados.</p>
     </footer>
+
+        <!-- Script para abrir/fechar o menu hamburger -->
+    <script>
+        const menuToggle = document.getElementById('menu-toggle');
+        const navMenu = document.getElementById('nav-menu');
+
+        menuToggle.addEventListener('click', () => {
+            navMenu.classList.toggle('show');
+            menuToggle.classList.toggle('open');
+            const isExpanded = menuToggle.getAttribute('aria-expanded') === 'true';
+            menuToggle.setAttribute('aria-expanded', !isExpanded);
+        });
+    </script>
+
 
 </body>
 </html>
