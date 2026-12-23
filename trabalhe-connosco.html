@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UTOHO | Trabalhe Connosco</title>
+    <link rel="icon" type="image/png" href="logo-utoho.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Menu de Navegação -->
+    <header>
+        <a href="index.html" class="logo-link">
+            <img src="logo-utoho.png" alt="UTOHO - Construção civil e comércio" class="logo-img">
+        </a>
+        <nav>
+            <ul>
+                <li><a href="index.html">Quem somos</a></li>
+                <li><a href="projetos.html">Nossos Projetos</a></li>
+                <li><a href="trabalhe-connosco.html" class="active">Trabalhe Connosco</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Seção Trabalhe Connosco -->
+    <section>
+        <h2 class="section-title">Trabalhe Connosco</h2>
+        <p class="section-subtitle">Faça parte da equipa UTOHO nas áreas de projecto, construção e fiscalização</p>
+
+        <div class="form-container">
+            <!-- Substitua SEU_EMAIL_AQUI@gmail.com pelo e-mail da empresa -->
+            <form action="https://formsubmit.co" method="POST" enctype="multipart/form-data">
+                
+                <!-- Configurações do FormSubmit -->
+                <input type="hidden" name="_subject" value="Nova Candidatura - Site UTOHO">
+                <input type="hidden" name="_template" value="table">
+                <input type="hidden" name="_captcha" value="false">
+
+                <div class="form-group">
+                    <label for="nome">Nome Completo *</label>
+                    <input type="text" id="nome" name="Nome" placeholder="Digite o seu nome completo" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">E-mail *</label>
+                    <input type="email" id="email" name="Email" placeholder="seuemail@exemplo.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="telefone">Telefone / Telemóvel *</label>
+                    <input type="tel" id="telefone" name="Telefone" placeholder="+244 900 000 000" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="area">Área de Interesse</label>
+                    <select id="area" name="Area_de_Interesse">
+                        <option value="Projectos Arquitectónicos">Projectos Arquitectónicos</option>
+                        <option value="Obras Civis / Engenharia">Obras Civis / Engenharia</option>
+                        <option value="Fiscalização de Obras">Fiscalização de Obras</option>
+                        <option value="Consultoria Técnica / Gestão">Consultoria Técnica / Gestão</option>
+                        <option value="Administrativo / Comércio">Administrativo / Comércio</option>
+                    </select>
+                </div>
+
+                <!-- Botão para Adicionar Currículo (CV) com visualização do nome do ficheiro -->
+                <div class="form-group">
+                    <label>Anexar Currículo (CV) *</label>
+                    <div class="file-upload-wrapper">
+                        <label for="cv-upload" class="custom-file-btn" id="file-label">
+                            📎 Clique aqui para adicionar o seu Currículo (PDF, DOC)
+                        </label>
+                        <input type="file" id="cv-upload" name="attachment" accept=".pdf,.doc,.docx" required>
+                    </div>
+                    <small id="file-name-display" style="display: block; margin-top: 8px; color: #008b9b; font-weight: 600;"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="mensagem">Mensagem ou Apresentação (Opcional)</label>
+                    <textarea id="mensagem" name="Mensagem" rows="4" placeholder="Fale brevemente sobre a sua experiência..."></textarea>
+                </div>
+
+                <button type="submit" class="btn" style="width: 100%;">Enviar Candidatura</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Rodapé -->
+    <footer>
+        <p>&copy; 2026 UTOHO - Construção civil e comércio. Todos os direitos reservados.</p>
+    </footer>
+
+    <!-- Script para mostrar o nome do ficheiro CV selecionado -->
+    <script>
+        const cvInput = document.getElementById('cv-upload');
+        const fileLabel = document.getElementById('file-label');
+        const fileNameDisplay = document.getElementById('file-name-display');
+
+        cvInput.addEventListener('change', function() {
+            if (this.files && this.files.length > 0) {
+                const fileName = this.files[0].name;
+                fileLabel.textContent = "✅ Currículo Anexado (Clique para alterar)";
+                fileLabel.style.borderColor = "#008b9b";
+                fileLabel.style.backgroundColor = "#e6f7f9";
+                fileNameDisplay.textContent = "Ficheiro selecionado: " + fileName;
+            } else {
+                fileLabel.textContent = "📎 Clique aqui para adicionar o seu Currículo (PDF, DOC)";
+                fileNameDisplay.textContent = "";
+            }
+        });
+    </script>
+
+</body>
+</html>
