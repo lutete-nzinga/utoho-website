@@ -9,109 +9,147 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
     <!-- Menu de Navegação -->
-    <header>
-        <a href="index.html" class="logo-link">
-            <img src="images/logo-utoho.jpg" alt="UTOHO - Construção civil e comércio" class="logo-img">
-        </a>
+<header>
+    <a href="index.html" class="logo-link">
+        <img src="images/logo-utoho.jpg" alt="UTOHO - Construção civil e comércio" class="logo-img">
+    </a>
 
-        <!-- Botão Hamburger (Visível apenas em telas pequenas) -->
-        <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menu" aria-expanded="false">
-            <span></span>
-            <span></span>
-            <span></span>
-        </button>
+    <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
 
-        <nav id="nav-menu">
-            <ul>
-                <li><a href="index.html">Quem somos</a></li>
-                <li><a href="projetos.html" class="active">Nossos Projetos</a></li>
-                <li><a href="trabalhe-connosco.html">Trabalhe Connosco</a></li>
-            </ul>
-        </nav>
-    </header>
+    <nav id="nav-menu">
+        <ul>
+            <li><a href="index.html">Quem somos</a></li>
+            <li><a href="projetos.html" class="active">Nossos Projetos</a></li>
+            <li><a href="trabalhe-connosco.html">Trabalhe Connosco</a></li>
+        </ul>
+    </nav>
+</header>
 
-
-    <!-- Seção de Projetos -->
-    <section>
+<!-- Seção de Projetos -->
+<section class="reveal">
+    <div class="section-header">
+        <span class="section-tag">Portfólio</span>
         <h2 class="section-title">Nossos Projetos</h2>
-        <p class="section-subtitle">Explore algumas das nossas principais obras de projecto, construção e fiscalização</p>
+        <div class="section-line"></div>
+        <p style="margin-top: 1rem; color: var(--text-muted);">Explore as nossas obras nas áreas de arquitectura, construção civil e fiscalização</p>
+    </div>
 
-        <div class="grid-3">
-            <div class="card">
-                <img src="images/residencia-utoho.jpg" alt="Edifício Residencial">
-                <div class="card-content">
-                    <span class="role">OBRAS CIVIS • CONCLUÍDO</span>
-                    <h3>Residência</h3>
-                    <p>Execução de obra residencial pela UTOHO, com acompanhamento técnico e rigor em cada etapa construtiva, assegurando qualidade, precisão e conformidade com o projeto.</p>
-                </div>
+    <!-- Botões de Filtro Interativos -->
+    <div class="filter-bar">
+        <button class="filter-btn active" data-filter="all">Todos os Projectos</button>
+        <button class="filter-btn" data-filter="obras">Obras Civis</button>
+        <button class="filter-btn" data-filter="arquitectura">Arquitectura</button>
+        <button class="filter-btn" data-filter="fiscalizacao">Fiscalização</button>
+    </div>
+
+    <!-- Grelha de Projectos -->
+    <div class="grid-3">
+        <!-- Projeto 1 -->
+        <div class="card project-card" data-category="obras">
+            <div class="card-img-box">
+                <img src="images/kilamba-utoho.jpg" alt="Edifício Empresarial">
             </div>
-
-            <div class="card">
-                <img src="images/kilamba-utoho.jpg" alt="Edifício Residencial">
-                <div class="card-content">
-                    <span class="role">PROJECTO RESIDENCIAL • CONCLUÍDO</span>
-                    <h3>Residência no Kilamba</h3>
-                    <p>Execução de obra residencial pela UTOHO, com acompanhamento técnico e rigor em cada etapa construtiva, assegurando qualidade, precisão e conformidade com o projeto.</p>
-                </div>
-            </div>
-
-            <div class="card">
-                <img src="images/patriota-utoho.jpg" alt="Obra Residencial">
-                <div class="card-content">
-                    <span class="role">RESIDÊNCIA • EM ANDAMENTO</span>
-                    <h3>Residência no Patriota</h3>
-                    <p>Execução de obra residencial pela UTOHO, com acompanhamento técnico e rigor em cada etapa construtiva, assegurando qualidade, precisão e conformidade com o projeto.</p>
-                </div>
-            </div>
-
-            <div class="card">
-                <img src="images/design-interiores-utoho.jpg" alt="Design de Interiores">
-                <div class="card-content">
-                    <span class="role">PROJECTO DE DESIGN DE INTERIORES • CONCLUÍDO</span>
-                    <h3>Residência Moderna</h3>
-                    <p>Projeto de design de interiores desenvolvido pela UTOHO, com foco na funcionalidade, conforto e valorização estética dos espaços, criando uma residência moderna, sofisticada e harmoniosa.</p>
-                </div>
-            </div>
-
-            <div class="card">
-                <img src="images/design-interiores-utoho.jpg" alt="Design de Interiores">
-                <div class="card-content">
-                    <span class="role">PROJECTO DE DESIGN DE INTERIORES • CONCLUÍDO</span>
-                    <h3>Residência Moderna</h3>
-                    <p>Projeto de design de interiores desenvolvido pela UTOHO, com foco na funcionalidade, conforto e valorização estética dos espaços, criando uma residência moderna, sofisticada e harmoniosa.</p>
-                </div>
-            </div>
-
-            <div class="card">
-                <img src="images/design-interiores-utoho.jpg" alt="Design de Interiores">
-                <div class="card-content">
-                    <span class="role">PROJECTO DE DESIGN DE INTERIORES • CONCLUÍDO</span>
-                    <h3>Residência Moderna</h3>
-                    <p>Projeto de design de interiores desenvolvido pela UTOHO, com foco na funcionalidade, conforto e valorização estética dos espaços, criando uma residência moderna, sofisticada e harmoniosa.</p>
-                </div>
+            <div class="card-content">
+                <span class="role">OBRAS CIVIS • CONCLUÍDO</span>
+                <h3>Torre Empresarial Atlântico</h3>
+                <p>Edifício corporativo moderno com fachada em vidro temperado, escritórios executivos e certificação de eficiência.</p>
             </div>
         </div>
-    </section>
 
-    <!-- Rodapé -->
-    <footer>
+        <!-- Projeto 2 -->
+        <div class="card project-card" data-category="arquitectura">
+            <div class="card-img-box">
+                <img src="images/index-banner-utoho.jpg" alt="Condomínio Residencial">
+            </div>
+            <div class="card-content">
+                <span class="role">ARQUITECTURA • CONCLUÍDO</span>
+                <h3>Residencial Jardins do Kilamba</h3>
+                <p>Condomínio fechado composto por moradias contemporâneas, zonas verdes, área de lazer completa e segurança 24h.</p>
+            </div>
+        </div>
+
+        <!-- Projeto 3 -->
+        <div class="card project-card" data-category="fiscalizacao">
+            <div class="card-img-box">
+                <img src="images/kilamba-utoho.jpg" alt="Centro Logístico">
+            </div>
+            <div class="card-content">
+                <span class="role">FISCALIZAÇÃO • EM ANDAMENTO</span>
+                <h3>Centro Logístico Viana</h3>
+                <p>Fiscalização técnica e gestão de obra para complexo de armazéns industriais com 15.000 m² de área coberta.</p>
+            </div>
+        </div>
+
+        <!-- Projeto 4 -->
+        <div class="card project-card" data-category="obras">
+            <div class="card-img-box">
+                <img src="images/index-banner-utoho.jpg" alt="Infraestrutura Urbana">
+            </div>
+            <div class="card-content">
+                <span class="role">OBRAS CIVIS • CONCLUÍDO</span>
+                <h3>Complexo Comercial Talatona</h3>
+                <p>Construção de espaço comercial com 40 lojas, praça de alimentação e estacionamento subterrâneo.</p>
+            </div>
+        </div>
+
+        <!-- Projeto 5 -->
+        <div class="card project-card" data-category="arquitectura">
+            <div class="card-img-box">
+                <img src="images/kilamba-utoho.jpg" alt="Projecto Residencial">
+            </div>
+            <div class="card-content">
+                <span class="role">ARQUITECTURA • CONCLUÍDO</span>
+                <h3>Villa Contemporânea</h3>
+                <p>Projecto arquitectónico e modelação 3D de residência unifamiliar de alto padrão com design minimalista.</p>
+            </div>
+        </div>
+
+        <!-- Projeto 6 -->
+        <div class="card project-card" data-category="fiscalizacao">
+            <div class="card-img-box">
+                <img src="images/index-banner-utoho.jpg" alt="Reabilitação de Edifício">
+            </div>
+            <div class="card-content">
+                <span class="role">FISCALIZAÇÃO • EM ANDAMENTO</span>
+                <h3>Reabilitação Edifício Sede</h3>
+                <p>Acompanhamento técnico, controlo orçamental e supervisão de reabilitação estrutural e acabamentos.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Rodapé -->
+<footer>
+    <div class="footer-grid">
+        <div class="footer-col">
+            <h4>UTOHO</h4>
+            <p>Arquitectura, Construção Civil, Fiscalização e Comércio. Projetando hoje, construindo um futuro melhor.</p>
+        </div>
+        <div class="footer-col">
+            <h4>Navegação</h4>
+            <a href="index.html">Quem somos</a>
+            <a href="projetos.html">Nossos Projetos</a>
+            <a href="trabalhe-connosco.html">Trabalhe Connosco</a>
+        </div>
+        <div class="footer-col">
+            <h4>Contactos</h4>
+            <p>Centralidade do Kilamba, Luanda, Angola</p>
+            <p>Email: geral@utoho.co.ao</p>
+            <p>Tel: +244 900 000 000</p>
+        </div>
+    </div>
+    <div class="footer-bottom">
         <p>&copy; 2026 UTOHO - Construção civil e comércio. Todos os direitos reservados.</p>
-    </footer>
+    </div>
+</footer>
 
-        <!-- Script para abrir/fechar o menu hamburger -->
-    <script>
-        const menuToggle = document.getElementById('menu-toggle');
-        const navMenu = document.getElementById('nav-menu');
-
-        menuToggle.addEventListener('click', () => {
-            navMenu.classList.toggle('show');
-            menuToggle.classList.toggle('open');
-            const isExpanded = menuToggle.getAttribute('aria-expanded') === 'true';
-            menuToggle.setAttribute('aria-expanded', !isExpanded);
-        });
-    </script>
+    
+    <script src="script.js"></script>
 
 
 </body>

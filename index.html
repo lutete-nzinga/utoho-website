@@ -4,145 +4,239 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>UTOHO | Arquitectura, Construção e Fiscalização</title>
-    <!-- Ícone do Website (Favicon) -->
-    <link rel="icon" type="image/jpg" href="images/logo-utoho.jpg">
+    <link rel="icon" type="image/jpeg" href="images/logo-utoho.jpg">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
     <!-- Menu de Navegação -->
-    <header>
-        <a href="index.html" class="logo-link">
-            <img src="images/logo-utoho.jpg" alt="UTOHO - Construção civil e comércio" class="logo-img">
-        </a>
+<header>
+    <a href="index.html" class="logo-link">
+        <img src="images/logo-utoho.jpg" alt="UTOHO - Construção civil e comércio" class="logo-img">
+    </a>
 
-        <!-- Botão Hamburger (Visível apenas em telas pequenas) -->
-        <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menu" aria-expanded="false">
-            <span></span>
-            <span></span>
-            <span></span>
-        </button>
+    <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
 
-        <nav id="nav-menu">
-            <ul>
-                <li><a href="index.html" class="active">Quem somos</a></li>
-                <li><a href="projetos.html">Nossos Projetos</a></li>
-                <li><a href="trabalhe-connosco.html">Trabalhe Connosco</a></li>
-            </ul>
-        </nav>
-    </header>
+    <nav id="nav-menu">
+        <ul>
+            <li><a href="index.html" class="active">Quem somos</a></li>
+            <li><a href="projetos.html">Nossos Projetos</a></li>
+            <li><a href="trabalhe-connosco.html">Trabalhe Connosco</a></li>
+        </ul>
+    </nav>
+</header>
 
-
-    <!-- Banner Principal -->
-    <div class="hero-banner">
-        <img src="images/index-banner-utoho.jpg" alt="UTOHO - Arquitectura e Construção: Projetando hoje, construindo um futuro melhor">
-        <div class="hero-cta-bar">
-            <p>Conheça as nossas obras de Arquitectura, Engenharia Civil e Fiscalização</p>
-            <a href="projetos.html" class="btn">Ver Nossos Projetos</a>
+<!-- Slider Interativo Principal -->
+<div class="slider-container">
+    <div class="slide active" style="background-image: url('images/index-banner-utoho.jpg');">
+        <div class="slide-content">
+            <span class="slide-badge">Arquitectura &amp; Construção</span>
+            <h1>Projetando Hoje, Construindo um Futuro Melhor</h1>
+            <p>Soluções completas em projectos arquitectónicos, obras civis, fiscalização e gestão de empreendimentos com rigor técnico.</p>
+            <a href="projetos.html" class="btn">Explorar Projetos</a>
         </div>
     </div>
 
-    <!-- Seção Quem Somos -->
-    <section id="quem-somos">
+    <div class="slide" style="background-image: url('images/kilamba-utoho.jpg');">
+        <div class="slide-content">
+            <span class="slide-badge">Engenharia &amp; Fiscalização</span>
+            <h1>Solidez e Inovação em Cada Detalhe</h1>
+            <p>Acompanhamento rigoroso de obras residenciais, comerciais e industriais com foco na segurança e cumprimento de prazos.</p>
+            <a href="#servicos" class="btn">Nossos Serviços</a>
+        </div>
+    </div>
+
+    <div class="slide" style="background-image: url('images/index-banner-utoho.jpg');">
+        <div class="slide-content">
+            <span class="slide-badge">Equipa Especializada</span>
+            <h1>Faça Parte da Nossa História</h1>
+            <p>Procuramos talentos nas áreas de engenharia, arquitectura e construção civil para crescer connosco.</p>
+            <a href="trabalhe-connosco.html" class="btn">Trabalhe Connosco</a>
+        </div>
+    </div>
+
+    <button class="slider-btn prev-btn" id="prevSlide" aria-label="Anterior">&#10094;</button>
+    <button class="slider-btn next-btn" id="nextSlide" aria-label="Próximo">&#10095;</button>
+
+    <div class="slider-dots" id="sliderDots">
+        <span class="dot active" data-index="0"></span>
+        <span class="dot" data-index="1"></span>
+        <span class="dot" data-index="2"></span>
+    </div>
+</div>
+
+<!-- Barra de Estatísticas Animadas -->
+<div class="stats-bar">
+    <div class="stat-item reveal">
+        <h2 class="counter" data-target="15">0</h2>
+        <p>Anos de Experiência</p>
+    </div>
+    <div class="stat-item reveal">
+        <h2 class="counter" data-target="85">0</h2>
+        <p>Obras e Projectos</p>
+    </div>
+    <div class="stat-item reveal">
+        <h2 class="counter" data-target="100">0</h2>
+        <p>% Compromisso e Rigor</p>
+    </div>
+    <div class="stat-item reveal">
+        <h2 class="counter" data-target="40">0</h2>
+        <p>Especialistas Técnicos</p>
+    </div>
+</div>
+
+<!-- Seção Quem Somos -->
+<section id="quem-somos" class="reveal">
+    <div class="section-header">
+        <span class="section-tag">Sobre a Empresa</span>
         <h2 class="section-title">Quem Somos</h2>
-        <p class="section-subtitle">Qualidade, Inovação, Compromisso e Desenvolvimento</p>
-        
-        <div class="about-grid">
-            <div>
-                <h3>Projectos Arquitectónicos, Obras Civis e Fiscalização</h3>
-                <br>
-                <p>A <strong>UTOHO</strong> atua nos setores de construção civil e comércio, oferecendo soluções integradas de projectos arquitectónicos, obras civis, consultoria técnica e gestão de projectos.</p>
-                <br>
-                <p>Substitua este texto posteriormente pela história real da UTOHO, certificações, área de atuação e diferenciais competitivos que tornam a empresa referência no mercado.</p>
-            </div>
-            <div>
-                <img src="images/kilamba-utoho.jpg" alt="Equipa de engenharia UTOHO">
-            </div>
+        <div class="section-line"></div>
+    </div>
+    
+    <div class="about-grid">
+        <div>
+            <h3>Excelência em Arquitectura, Construção Civil e Fiscalização</h3>
+            <br>
+            <p>A <strong>UTOHO</strong> atua nos setores de construção civil e comércio em Angola, oferecendo soluções integradas de projectos arquitectónicos, execução de obras civis, consultoria técnica e gestão de empreendimentos.</p>
+            <br>
+            <p>Trabalhamos com rigor técnico, inovação e compromisso total com a qualidade e os prazos estabelecidos para cada cliente.</p>
         </div>
-    </section>
+        <div class="about-img-wrapper">
+            <img src="images/kilamba-utoho.jpg" alt="Equipa de engenharia UTOHO">
+        </div>
+    </div>
+</section>
 
-    <!-- Seção de Testemunhos -->
-    <section class="bg-light">
+<!-- Seção Nossos Serviços -->
+<section id="servicos" class="bg-light reveal">
+    <div class="section-header">
+        <span class="section-tag">O Que Fazemos</span>
+        <h2 class="section-title">Nossos Serviços</h2>
+        <div class="section-line"></div>
+    </div>
+
+    <div class="grid-3">
+        <div class="service-box">
+            <span class="service-icon">&#127959;</span>
+            <h3>Projectos Arquitectónicos</h3>
+            <p>Concepção de plantas, modelação 3D, licenciamentos e planeamento urbano funcional e moderno.</p>
+        </div>
+        <div class="service-box">
+            <span class="service-icon">&#128736;</span>
+            <h3>Obras Civis &amp; Construção</h3>
+            <p>Execução de edifícios residenciais, comerciais, infraestruturas e remodelações com materiais de alta durabilidade.</p>
+        </div>
+        <div class="service-box">
+            <span class="service-icon">&#128203;</span>
+            <h3>Fiscalização &amp; Gestão</h3>
+            <p>Controlo técnico, orçamentação, gestão de segurança no trabalho e garantia de qualidade em todas as fases da obra.</p>
+        </div>
+    </div>
+</section>
+
+<!-- Seção de Testemunhos -->
+<section class="reveal">
+    <div class="section-header">
+        <span class="section-tag">Confiança</span>
         <h2 class="section-title">Testemunhos</h2>
-        <p class="section-subtitle">O que dizem os nossos clientes e parceiros</p>
+        <div class="section-line"></div>
+    </div>
 
-        <div class="grid-3">
-            <div class="testimonial-card">
-                <p>"A equipa da UTOHO superou todas as nossas expectativas. Entregaram o edifício comercial dentro do prazo estipulado e com um acabamento impecável."</p>
-                <strong>— Carlos Mendes</strong><br>
-                <small>Diretor do Grupo Comercial Atlântico</small>
-            </div>
-
-            <div class="testimonial-card">
-                <p>"Profissionalismo e transparência em todas as etapas de fiscalização e execução. Recomendo fortemente a UTOHO para qualquer empreendimento."</p>
-                <strong>— Mariana Silva</strong><br>
-                <small>Investidora Imobiliária</small>
-            </div>
-
-            <div class="testimonial-card">
-                <p>"Excelente gestão técnica e segurança no canteiro de obras. Foi uma parceria de muito sucesso na construção do nosso condomínio."</p>
-                <strong>— Eng.º Roberto Costa</strong><br>
-                <small>Arquiteto Parceiro</small>
-            </div>
+    <div class="grid-3">
+        <div class="testimonial-card">
+            <p>"A equipa da UTOHO superou todas as nossas expectativas. Entregaram o edifício comercial dentro do prazo estipulado e com um acabamento impecável."</p>
+            <strong>— Carlos Mendes</strong><br>
+            <small>Diretor do Grupo Comercial Atlântico</small>
         </div>
-    </section>
 
-    <!-- Seção de Executivos (Fim da Página Principal) -->
-    <section id="executivos">
+        <div class="testimonial-card">
+            <p>"Profissionalismo e transparência em todas as etapas de fiscalização e execução. Recomendo fortemente a UTOHO para qualquer empreendimento."</p>
+            <strong>— Mariana Silva</strong><br>
+            <small>Investidora Imobiliária</small>
+        </div>
+
+        <div class="testimonial-card">
+            <p>"Excelente gestão técnica e segurança no canteiro de obras. Foi uma parceria de muito sucesso na construção do nosso condomínio."</p>
+            <strong>— Eng.º Roberto Costa</strong><br>
+            <small>Arquiteto Parceiro</small>
+        </div>
+    </div>
+</section>
+
+<!-- Seção de Executivos -->
+<section id="executivos" class="bg-light reveal">
+    <div class="section-header">
+        <span class="section-tag">Equipa Executiva</span>
         <h2 class="section-title">Nossa Liderança</h2>
-        <p class="section-subtitle">Conheça os executivos à frente da UTOHO</p>
+        <div class="section-line"></div>
+    </div>
 
-        <div class="grid-3">
-            <!-- Presidente -->
-            <div class="card">
-                <img src="images/eugenio-augusto.jpg" alt="Foto do Presidente">
-                <div class="card-content">
-                    <span class="role">PRESIDENTE</span>
-                    <h3>Eugénio Augusto</h3>
-                    <p>Engenheiro Civil com vasta experiência na gestão de grandes obras, projectos estruturais e desenvolvimento estratégico.</p>
-                </div>
+    <div class="grid-3">
+        <div class="card">
+            <div class="card-img-box">
+                <img src="images/eugenio-augusto.jpg" alt="Presidente">
             </div>
-
-            <!-- Director -->
-            <div class="card">
-                <img src="images/eugenio-augusto.jpg" alt="Foto da Directora">
-                <div class="card-content">
-                    <span class="role">DIRECTOR</span>
-                    <h3>Eugénio Augusto</h3>
-                    <p>Especialista em gestão de projectos, fiscalização e logística de construção, garantindo a qualidade técnica em cada entrega.</p>
-                </div>
-            </div>
-
-            <!-- Chefe de Finanças -->
-            <div class="card">
-                <img src="images/eugenio-augusto.jpg" alt="Foto do Chefe de Finanças">
-                <div class="card-content">
-                    <span class="role">CHEFE DE FINANÇAS</span>
-                    <h3>Ricardo Almeida</h3>
-                    <p>Economista responsável pelo planeamento financeiro, auditoria e viabilidade económica de novos empreendimentos.</p>
-                </div>
+            <div class="card-content">
+                <span class="role">PRESIDENTE</span>
+                <h3>Eugénio Augusto</h3>
+                <p>Liderança estratégica, desenvolvimento de negócios e gestão de grandes empreendimentos de engenharia e construção.</p>
             </div>
         </div>
-    </section>
 
-    <!-- Rodapé -->
-    <footer>
+        <div class="card">
+            <div class="card-img-box">
+                <img src="images/eugenio-augusto.jpg" alt="Director">
+            </div>
+            <div class="card-content">
+                <span class="role">DIRECTOR</span>
+                <h3>Nome do Director</h3>
+                <p>Coordenação operacional de obras civis, fiscalização técnica e garantia de qualidade em cada entrega.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-img-box">
+                <img src="images/eugenio-augusto.jpg" alt="Chefe de Finanças">
+            </div>
+            <div class="card-content">
+                <span class="role">CHEFE DE FINANÇAS</span>
+                <h3>Ricardo Almeida</h3>
+                <p>Gestão financeira, auditoria, controlo orçamental e viabilidade económica de novos projectos.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Rodapé -->
+<footer>
+    <div class="footer-grid">
+        <div class="footer-col">
+            <h4>UTOHO</h4>
+            <p>Arquitectura, Construção Civil, Fiscalização e Comércio. Projetando hoje, construindo um futuro melhor.</p>
+        </div>
+        <div class="footer-col">
+            <h4>Navegação</h4>
+            <a href="index.html">Quem somos</a>
+            <a href="projetos.html">Nossos Projetos</a>
+            <a href="trabalhe-connosco.html">Trabalhe Connosco</a>
+        </div>
+        <div class="footer-col">
+            <h4>Contactos</h4>
+            <p>Centralidade do Kilamba, Luanda, Angola</p>
+            <p>Email: geral@utoho.co.ao</p>
+            <p>Tel: +244 900 000 000</p>
+        </div>
+    </div>
+    <div class="footer-bottom">
         <p>&copy; 2026 UTOHO - Construção civil e comércio. Todos os direitos reservados.</p>
-    </footer>
+    </div>
+</footer>
 
-        <!-- Script para abrir/fechar o menu hamburger -->
-    <script>
-        const menuToggle = document.getElementById('menu-toggle');
-        const navMenu = document.getElementById('nav-menu');
-
-        menuToggle.addEventListener('click', () => {
-            navMenu.classList.toggle('show');
-            menuToggle.classList.toggle('open');
-            const isExpanded = menuToggle.getAttribute('aria-expanded') === 'true';
-            menuToggle.setAttribute('aria-expanded', !isExpanded);
-        });
-    </script>
-
+    <script src="script.js"></script>
 
 </body>
 </html>

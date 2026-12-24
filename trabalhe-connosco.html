@@ -10,128 +10,118 @@
 <body>
 
     <!-- Menu de Navegação -->
-    <header>
-        <a href="index.html" class="logo-link">
-            <img src="images/logo-utoho.jpg" alt="UTOHO - Construção civil e comércio" class="logo-img">
-        </a>
+<header>
+    <a href="index.html" class="logo-link">
+        <img src="images/logo-utoho.jpg" alt="UTOHO - Construção civil e comércio" class="logo-img">
+    </a>
 
-        <!-- Botão Hamburger (Visível apenas em telas pequenas) -->
-        <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menu" aria-expanded="false">
-            <span></span>
-            <span></span>
-            <span></span>
-        </button>
+    <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
 
-        <nav id="nav-menu">
-            <ul>
-                <li><a href="index.html">Quem somos</a></li>
-                <li><a href="projetos.html">Nossos Projetos</a></li>
-                <li><a href="trabalhe-connosco.html" class="active">Trabalhe Connosco</a></li>
-            </ul>
-        </nav>
-    </header>
+    <nav id="nav-menu">
+        <ul>
+            <li><a href="index.html">Quem somos</a></li>
+            <li><a href="projetos.html">Nossos Projetos</a></li>
+            <li><a href="trabalhe-connosco.html" class="active">Trabalhe Connosco</a></li>
+        </ul>
+    </nav>
+</header>
 
-
-    <!-- Seção Trabalhe Connosco -->
-    <section>
+<!-- Seção Trabalhe Connosco -->
+<section class="reveal">
+    <div class="section-header">
+        <span class="section-tag">Carreiras</span>
         <h2 class="section-title">Trabalhe Connosco</h2>
-        <p class="section-subtitle">Faça parte da equipa UTOHO nas áreas de projecto, construção e fiscalização</p>
+        <div class="section-line"></div>
+        <p style="margin-top: 1rem; color: var(--text-muted);">Junte-se à equipa UTOHO nas áreas de arquitectura, engenharia civil, fiscalização e comércio</p>
+    </div>
 
-        <div class="form-container">
-            <!-- Substitua SEU_EMAIL_AQUI@gmail.com pelo e-mail da empresa -->
-            <form action="https://formsubmit.co" method="POST" enctype="multipart/form-data">
-                
-                <!-- Configurações do FormSubmit -->
-                <input type="hidden" name="_subject" value="Nova Candidatura - Site UTOHO">
-                <input type="hidden" name="_template" value="table">
-                <input type="hidden" name="_captcha" value="false">
+    <div class="form-container">
+        <!-- Substitua SEU_EMAIL_AQUI@gmail.com pelo e-mail real da UTOHO -->
+        <form action="https://formsubmit.co/SEU_EMAIL_AQUI@gmail.com" method="POST" enctype="multipart/form-data">
+            
+            <!-- Configurações do FormSubmit -->
+            <input type="hidden" name="_subject" value="Nova Candidatura - Site UTOHO">
+            <input type="hidden" name="_template" value="table">
+            <input type="hidden" name="_captcha" value="false">
 
-                <div class="form-group">
-                    <label for="nome">Nome Completo *</label>
-                    <input type="text" id="nome" name="Nome" placeholder="Digite o seu nome completo" required>
+            <div class="form-group">
+                <label for="nome">Nome Completo *</label>
+                <input type="text" id="nome" name="Nome" placeholder="Digite o seu nome completo" required>
+            </div>
+
+            <div class="form-group">
+                <label for="email">E-mail *</label>
+                <input type="email" id="email" name="Email" placeholder="seuemail@exemplo.com" required>
+            </div>
+
+            <div class="form-group">
+                <label for="telefone">Telefone / Telemóvel *</label>
+                <input type="tel" id="telefone" name="Telefone" placeholder="+244 900 000 000" required>
+            </div>
+
+            <div class="form-group">
+                <label for="area">Área de Interesse</label>
+                <select id="area" name="Area_de_Interesse">
+                    <option value="Projectos Arquitectónicos">Projectos Arquitectónicos</option>
+                    <option value="Obras Civis / Engenharia">Obras Civis / Engenharia</option>
+                    <option value="Fiscalização de Obras">Fiscalização de Obras</option>
+                    <option value="Consultoria Técnica / Gestão">Consultoria Técnica / Gestão</option>
+                    <option value="Administrativo / Comércio">Administrativo / Comércio</option>
+                </select>
+            </div>
+
+            <!-- Botão para Adicionar Currículo (CV) -->
+            <div class="form-group">
+                <label>Anexar Currículo (CV) *</label>
+                <div class="file-upload-wrapper">
+                    <label for="cv-upload" class="custom-file-btn" id="file-label">
+                        &#128206; Clique aqui para adicionar o seu Currículo (PDF, DOC)
+                    </label>
+                    <input type="file" id="cv-upload" name="attachment" accept=".pdf,.doc,.docx" required>
                 </div>
+                <small id="file-name-display" style="display: block; margin-top: 8px; color: #008b9b; font-weight: 600;"></small>
+            </div>
 
-                <div class="form-group">
-                    <label for="email">E-mail *</label>
-                    <input type="email" id="email" name="Email" placeholder="seuemail@exemplo.com" required>
-                </div>
+            <div class="form-group">
+                <label for="mensagem">Mensagem ou Apresentação (Opcional)</label>
+                <textarea id="mensagem" name="Mensagem" rows="4" placeholder="Fale brevemente sobre a sua experiência..."></textarea>
+            </div>
 
-                <div class="form-group">
-                    <label for="telefone">Telefone / Telemóvel *</label>
-                    <input type="tel" id="telefone" name="Telefone" placeholder="+244 900 000 000" required>
-                </div>
+            <button type="submit" class="btn" style="width: 100%;">Enviar Candidatura</button>
+        </form>
+    </div>
+</section>
 
-                <div class="form-group">
-                    <label for="area">Área de Interesse</label>
-                    <select id="area" name="Area_de_Interesse">
-                        <option value="Projectos Arquitectónicos">Projectos Arquitectónicos</option>
-                        <option value="Obras Civis / Engenharia">Obras Civis / Engenharia</option>
-                        <option value="Fiscalização de Obras">Fiscalização de Obras</option>
-                        <option value="Consultoria Técnica / Gestão">Consultoria Técnica / Gestão</option>
-                        <option value="Administrativo / Comércio">Administrativo / Comércio</option>
-                    </select>
-                </div>
-
-                <!-- Botão para Adicionar Currículo (CV) com visualização do nome do ficheiro -->
-                <div class="form-group">
-                    <label>Anexar Currículo (CV) *</label>
-                    <div class="file-upload-wrapper">
-                        <label for="cv-upload" class="custom-file-btn" id="file-label">
-                            📎 Adicionar o seu Currículo
-                        </label>
-                        <input type="file" id="cv-upload" name="attachment" accept=".pdf,.doc,.docx" required>
-                    </div>
-                    <small id="file-name-display" style="display: block; margin-top: 8px; color: #008b9b; font-weight: 600;"></small>
-                </div>
-
-                <div class="form-group">
-                    <label for="mensagem">Mensagem ou Apresentação (Opcional)</label>
-                    <textarea id="mensagem" name="Mensagem" rows="4" placeholder="Fale brevemente sobre a sua experiência..."></textarea>
-                </div>
-
-                <button type="submit" class="btn" style="width: 100%;">Enviar Candidatura</button>
-            </form>
+<!-- Rodapé -->
+<footer>
+    <div class="footer-grid">
+        <div class="footer-col">
+            <h4>UTOHO</h4>
+            <p>Arquitectura, Construção Civil, Fiscalização e Comércio. Projetando hoje, construindo um futuro melhor.</p>
         </div>
-    </section>
-
-    <!-- Rodapé -->
-    <footer>
+        <div class="footer-col">
+            <h4>Navegação</h4>
+            <a href="index.html">Quem somos</a>
+            <a href="projetos.html">Nossos Projetos</a>
+            <a href="trabalhe-connosco.html">Trabalhe Connosco</a>
+        </div>
+        <div class="footer-col">
+            <h4>Contactos</h4>
+            <p>Centralidade do Kilamba, Luanda, Angola</p>
+            <p>Email: geral@utoho.co.ao</p>
+            <p>Tel: +244 900 000 000</p>
+        </div>
+    </div>
+    <div class="footer-bottom">
         <p>&copy; 2026 UTOHO - Construção civil e comércio. Todos os direitos reservados.</p>
-    </footer>
-
-    <!-- Script para mostrar o nome do ficheiro CV selecionado -->
-    <script>
-        const cvInput = document.getElementById('cv-upload');
-        const fileLabel = document.getElementById('file-label');
-        const fileNameDisplay = document.getElementById('file-name-display');
-
-        cvInput.addEventListener('change', function() {
-            if (this.files && this.files.length > 0) {
-                const fileName = this.files[0].name;
-                fileLabel.textContent = "✅ Currículo Anexado (Clique para alterar)";
-                fileLabel.style.borderColor = "#008b9b";
-                fileLabel.style.backgroundColor = "#e6f7f9";
-                fileNameDisplay.textContent = "Ficheiro selecionado: " + fileName;
-            } else {
-                fileLabel.textContent = "📎 Clique aqui para adicionar o seu Currículo (PDF, DOC)";
-                fileNameDisplay.textContent = "";
-            }
-        });
-    </script>
-
-        <!-- Script para abrir/fechar o menu hamburger -->
-    <script>
-        const menuToggle = document.getElementById('menu-toggle');
-        const navMenu = document.getElementById('nav-menu');
-
-        menuToggle.addEventListener('click', () => {
-            navMenu.classList.toggle('show');
-            menuToggle.classList.toggle('open');
-            const isExpanded = menuToggle.getAttribute('aria-expanded') === 'true';
-            menuToggle.setAttribute('aria-expanded', !isExpanded);
-        });
-    </script>
-
+    </div>
+</footer>
+   
+    <script src="script.js"></script>
 
 </body>
 </html>
